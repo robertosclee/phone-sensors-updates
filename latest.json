@@ -1,8 +1,9 @@
 {
-  "versionCode": 14,
-  "versionName": "0.9.4",
-  "file": "PhoneSensors-0.9.4.apk",
-  "size": 62246441,
-  "sha256": "4cabf95eb4984222e29f0c3dfd0c4c73c4e7d4318d531036c32372e9cc3337d1",
-  "notes": "The compass has a detailed dial, your saved places as colored dots, a status row, detail cards, and a vehicle mode with a speedometer."
+  "versionCode": 15,
+  "versionName": "0.10",
+  "file": "PhoneSensors-0.10.apk",
+  "size": 61505670,
+  "sha256": "538f18a750581905b10c9b468f1f8691640af68e1e27d694f94ec6a664292105",
+  "notes": "Choose English or Dutch in Settings.",
+  "dutchNotes": "Kies Engels of Nederlands in de instellingen."
 }
