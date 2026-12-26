@@ -1,8 +1,8 @@
 {
-  "versionCode": 9,
-  "versionName": "0.8",
-  "file": "PhoneSensors-0.8.apk",
-  "size": 61144226,
-  "sha256": "9cc52dc404a8f4e1ccd5503f94451e21f8eb0ef9a649e871ae5fb7b4492c8f4e",
-  "notes": "The app can now update itself. Every sensor has a dial, a 5-minute chart and snapshots."
+  "versionCode": 10,
+  "versionName": "0.9",
+  "file": "PhoneSensors-0.9.apk",
+  "size": 61242530,
+  "sha256": "bdcd1aea10a6c50a2166f7224258242d3fd91ad56d0b36a64e36f97d107f00ea",
+  "notes": "The code maker and the text reader now remember your last 50 codes and texts."
 }
