@@ -1,8 +1,8 @@
 {
-  "versionCode": 10,
-  "versionName": "0.9",
-  "file": "PhoneSensors-0.9.apk",
-  "size": 61242530,
-  "sha256": "bdcd1aea10a6c50a2166f7224258242d3fd91ad56d0b36a64e36f97d107f00ea",
-  "notes": "The code maker and the text reader now remember your last 50 codes and texts."
+  "versionCode": 11,
+  "versionName": "0.9.1",
+  "file": "PhoneSensors-0.9.1.apk",
+  "size": 61275298,
+  "sha256": "4e80b004cdabb16ce5af93d84f3090738a9c3cbc6c56da6c0c356d8360839daf",
+  "notes": "Brightness now tries every light sensor on the phone, and tells you more when none of them answers."
 }
