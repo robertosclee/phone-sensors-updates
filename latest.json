@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "0.9.1",
-  "file": "PhoneSensors-0.9.1.apk",
-  "size": 61275298,
-  "sha256": "4e80b004cdabb16ce5af93d84f3090738a9c3cbc6c56da6c0c356d8360839daf",
-  "notes": "Brightness now tries every light sensor on the phone, and tells you more when none of them answers."
+  "versionCode": 12,
+  "versionName": "0.9.2",
+  "file": "PhoneSensors-0.9.2.apk",
+  "size": 61308066,
+  "sha256": "ce4807e96ea800d70256ad2e2ac39a2bc527b28472e090eecaa68040137a3624",
+  "notes": "When the light sensor stays silent, Brightness asks it again and can estimate the light with the front camera."
 }
