@@ -1,0 +1,8 @@
+{
+  "versionCode": 9,
+  "versionName": "0.8",
+  "file": "PhoneSensors-0.8.apk",
+  "size": 61144226,
+  "sha256": "9cc52dc404a8f4e1ccd5503f94451e21f8eb0ef9a649e871ae5fb7b4492c8f4e",
+  "notes": "The app can now update itself. Every sensor has a dial, a 5-minute chart and snapshots."
+}
