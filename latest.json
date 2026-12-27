@@ -1,9 +1,9 @@
 {
-  "versionCode": 15,
-  "versionName": "0.10",
-  "file": "PhoneSensors-0.10.apk",
-  "size": 61505670,
-  "sha256": "538f18a750581905b10c9b468f1f8691640af68e1e27d694f94ec6a664292105",
-  "notes": "Choose English or Dutch in Settings.",
-  "dutchNotes": "Kies Engels of Nederlands in de instellingen."
+  "versionCode": 16,
+  "versionName": "0.10.1",
+  "file": "PhoneSensors-0.10.1.apk",
+  "size": 61505674,
+  "sha256": "4cdd72dd37b800b76430ad9285753a8ae96f33ed9a9b254e37109b66ebe3c73e",
+  "notes": "The compass no longer turns when you lean the phone sideways, and always shows the saved place you are pointing at.",
+  "dutchNotes": "Het kompas draait niet meer mee als je de telefoon opzij kantelt, en toont altijd de bewaarde plaats waar je naar wijst."
 }
